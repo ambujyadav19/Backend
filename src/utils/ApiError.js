@@ -1,4 +1,4 @@
-const { startSession } = require("mongoose");
+// const { startSession } = require("mongoose");
 
 class ApiError extends Error{
     constructor(
@@ -16,7 +16,7 @@ class ApiError extends Error{
 
 
         if(stack){
-            this.statck=stack
+            this.stack=stack
         }else{
             Error.captureStackTrace(this,this.constructor)
         }
